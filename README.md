@@ -1,2 +1,1 @@
-# logistc-vs-random-forest-
- machine learning project that predicts customer credit scores using classification models
+In this project i cleaned and preprocessed  credit score dataset to prepare it for machine learning. i handled missing values cleaned invalid data and converted categorical features into numerical features using one-hot encoding Then i trained and compared Logistic Regression and Random Forest models Random Forest achieved  better accuracy
